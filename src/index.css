@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+/* Custom utility to hide scrollbar but keep functionality */
+@layer utilities {
+  .scrollbar-none::-webkit-scrollbar {
+    display: none;
+  }
+  .scrollbar-none {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
+
+/* تھوڑی سی گلوبل سیٹنگ تاکہ پوری ایپ ڈیسک ٹاپ سافٹ ویئر جیسی لگے */
+html, body, #root {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #f9fafb;
+}
